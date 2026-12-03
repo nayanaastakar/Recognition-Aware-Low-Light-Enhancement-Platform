@@ -61,12 +61,12 @@ This platform implements and evaluates a **Recognition-Aware Low-Light Enhanceme
 ### 1. LOL Dataset Paired Image Quality Benchmark ($N=15$ `eval15` paired scenes)
 Evaluated strictly against paired high-exposure ground truth references:
 
-| Enhancement Method | PSNR (dB) ↑ | SSIM ↑ | NIQE (Naturalness) ↓ | Enh. Latency (ms) | Parameters |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Original (Baseline)** | 7.77 | 0.1265 | 5.63 | 0.0 ms | 0 |
-| **Zero-DCE (CVPR 2020)** | **17.12** | **0.8637** | 9.40 | 274.5 ms | 79,416 |
-| **IGR-Net (Proposed)** | 8.76 | 0.1706 | 6.56 | 343.0 ms | 62,060 |
-| **Retinexformer (Adapted)** | 11.64 | 0.4073 | **5.85** | 297.2 ms | 28,708 |
+| Enhancement Method | PSNR (dB) ↑ | SSIM ↑ | NIQE | Parameters |
+| :--- | :---: | :---: | :---: | :---: |
+| **Original (Baseline)** | 7.77 | 0.0805 | Not evaluated | 0 |
+| **Zero-DCE (CVPR 2020)** | **17.12** | **0.7701** | Not evaluated | 79,416 |
+| **IGR-Net (Proposed)** | 8.76 | 0.2636 | Not evaluated | 62,060 |
+| **Retinexformer (Adapted)** | 11.53 | 0.5909 | Not evaluated | 28,708 |
 
 ### 2. ExDark Object Detection Benchmark ($N=100$ Scenes, D-FINE-S $\tau=0.25$, $\text{IoU}\ge 0.50$)
 
